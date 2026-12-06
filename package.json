@@ -1,0 +1,33 @@
+{
+  "name": "dshm-allow-all",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSHM 免审批放行访问模式：为 workspace-allow / allow-all 权限预设自动放行全部审批请求。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib/index.js",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "plugin",
+    "access",
+    "approval"
+  ],
+  "license": "MIT"
+}

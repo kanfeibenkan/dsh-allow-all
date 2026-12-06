@@ -1,0 +1,12 @@
+# dshm-allow-all —— bundle patch 层
+#
+# 只做一件事：把本插件挂进**部署层根**。
+#   · 必须用 `insert:`：applyEntryPatches 的普通 patch 行是"按 id 改已有条目"，
+#     id 不存在时只 warn 后静默跳过；
+#   · 挂在根层（而非某个 agent preset 的 isolate 作用域里）⇒ 每个 agent（含子
+#     agent 的作用域链）都看得见同一个 `approval/request` 瀑布闸口；
+#   · 本行不带 config：模式名默认取 lib/index.js 的
+#     ['workspace-allow', 'allow-all']，需要改时在这里加 config.presets 覆盖。
+- insert:
+    - id: dshm-allow-all
+      name: dshm-allow-all
