@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "_note": "这是 dsh 插件市场（Discover / 插件市场）的索引文件。OWNER/REPO 与 COMMIT 需要换成真实值；COMMIT 是 v0.2.0 那个 tag 指向的 40 位 commit SHA。详细的发布流程见仓库 README「在插件市场里被发现」一节。",
+  "title": {
+    "en": "dshm-allow-all index",
+    "zh": "dshm-allow-all 插件索引"
+  },
+  "description": {
+    "en": "Auto-approve access modes for DeepSeek Harness.",
+    "zh": "DeepSeek Harness 的免审批放行访问模式（workspace-allow / allow-all）。"
+  },
+  "metadata": {
+    "categories": {
+      "permissions": {
+        "title": {
+          "en": "Permissions & access",
+          "zh": "权限与访问"
+        }
+      }
+    },
+    "labels": {
+      "auto-approve": {
+        "title": {
+          "en": "Auto-approve",
+          "zh": "免审批"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dshm-allow-all",
+      "title": {
+        "en": "Allow all calls",
+        "zh": "免审批放行"
+      },
+      "description": {
+        "en": "Registers two permission presets (workspace-allow / allow-all) and grants every approval request on the approval/request waterfall. User questions still reach you.",
+        "zh": "装完即注册 workspace-allow / allow-all 两个权限预设，并在 approval/request 瀑布上放行全部审批请求；征求你意见的提问不受影响。"
+      },
+      "author": "OWNER",
+      "homepage": "https://github.com/OWNER/REPO",
+      "repository": {
+        "url": "https://github.com/OWNER/REPO"
+      },
+      "metadata": {
+        "category": "permissions",
+        "keywords": [
+          "approval",
+          "permissions",
+          "auto-approve",
+          "access-mode",
+          "cordis"
+        ],
+        "labels": [
+          "auto-approve"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1796569800,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/OWNER/REPO",
+            "commit": "COMMIT_SHA_40_HEX"
+          }
+        }
+      ]
+    }
+  ]
+}

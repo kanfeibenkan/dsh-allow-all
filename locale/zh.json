@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "免审批放行访问模式",
+    "description": "在 workspace-allow / allow-all 权限预设下自动放行全部审批请求，工具调用不再停在审批卡片前。"
+  }
+}

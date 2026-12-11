@@ -1,8 +1,7 @@
 {
   "name": "dshm-allow-all",
-  "version": "0.1.0",
-  "private": true,
-  "description": "DSHM 免审批放行访问模式：为 workspace-allow / allow-all 权限预设自动放行全部审批请求。",
+  "version": "0.2.0",
+  "description": "DSH 免审批放行访问模式：装完即自动注册 workspace-allow / allow-all 两个权限预设，并在 approval/request 瀑布上放行全部审批请求。",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -21,13 +20,24 @@
       "patch": "./cordis.patch.yml"
     }
   },
+  "author": "kanfeibenkan",
+  "license": "MIT",
+  "homepage": "https://github.com/kanfeibenkan/dsh-allow-all#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kanfeibenkan/dsh-allow-all.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kanfeibenkan/dsh-allow-all/issues"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh",
     "cordis",
     "plugin",
     "access",
-    "approval"
-  ],
-  "license": "MIT"
+    "approval",
+    "auto-approve",
+    "permission-preset"
+  ]
 }

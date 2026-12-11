@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Allow-all access modes",
+    "description": "Grants every approval request automatically in the workspace-allow and allow-all permission presets, so tool calls never wait for an approval card."
+  }
+}
