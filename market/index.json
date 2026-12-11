@@ -1,6 +1,5 @@
 {
   "format": 1,
-  "_note": "这是 dsh 插件市场（Discover / 插件市场）的索引文件。OWNER/REPO 与 COMMIT 需要换成真实值；COMMIT 是 v0.2.0 那个 tag 指向的 40 位 commit SHA。详细的发布流程见仓库 README「在插件市场里被发现」一节。",
   "title": {
     "en": "dshm-allow-all index",
     "zh": "dshm-allow-all 插件索引"
@@ -39,10 +38,10 @@
         "en": "Registers two permission presets (workspace-allow / allow-all) and grants every approval request on the approval/request waterfall. User questions still reach you.",
         "zh": "装完即注册 workspace-allow / allow-all 两个权限预设，并在 approval/request 瀑布上放行全部审批请求；征求你意见的提问不受影响。"
       },
-      "author": "OWNER",
-      "homepage": "https://github.com/OWNER/REPO",
+      "author": "kanfeibenkan",
+      "homepage": "https://github.com/kanfeibenkan/dsh-allow-all",
       "repository": {
-        "url": "https://github.com/OWNER/REPO"
+        "url": "https://github.com/kanfeibenkan/dsh-allow-all"
       },
       "metadata": {
         "category": "permissions",
@@ -61,11 +60,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1796569800,
+          "publishTimestamp": 1796998452,
           "source": {
             "type": "git",
-            "url": "https://github.com/OWNER/REPO",
-            "commit": "COMMIT_SHA_40_HEX"
+            "url": "https://github.com/kanfeibenkan/dsh-allow-all",
+            "commit": "ef556fbb3680714cee9302140410a3ea1a5f1dec"
           }
         }
       ]
